@@ -1,13 +1,18 @@
 # Communications. Le titre reste dans sa langue d'origine (title_lang) ;
 # seul le contexte est traduit. Les champs en/fr sont du Markdown.
+- date: 2026-12-10
+  title: "L’Observatoire Laudisi&nbsp;: développement d’un outil pour l’étude des chaînes d’information en continu en France"
+  title_lang: fr
+  en: '[<span lang="fr">Semaine Data-SHS 2026</span>](https://datashs26-pudps.sciencesconf.org/), ENS Paris-Saclay (in person and online).'
+  fr: '[Semaine Data-SHS 2026](https://datashs26-pudps.sciencesconf.org/), ENS Paris-Saclay (sur place et en distanciel).'
 - date: 2026-12-03
   en: '[AI & NLP Workshop](https://acss-dig.psl.eu/fr/seminaires/nlp), ACSS-PSL Institute (online).'
   fr: '[Atelier IA & NLP](https://acss-dig.psl.eu/fr/seminaires/nlp), Institut ACSS-PSL (en ligne).'
 - date: 2026-11-30
   title: "Montrées plus qu’entendues&nbsp;? Mesurer en continu l’écart entre présence à l’écran et accès à la parole des femmes sur les chaînes d’information françaises"
   title_lang: fr
-  en: 'Study day <span lang="fr">«&nbsp;Mesurer la diversité de genre dans les contenus médiatiques&nbsp;: l’apport des sciences sociales computationnelles&nbsp;»</span>, Grenoble.'
-  fr: 'Journée d’étude «&nbsp;Mesurer la diversité de genre dans les contenus médiatiques&nbsp;: l’apport des sciences sociales computationnelles&nbsp;», Grenoble.'
+  en: 'Study day [<span lang="fr">«&nbsp;Mesurer la diversité de genre dans les contenus médiatiques&nbsp;: l’apport des sciences sociales computationnelles&nbsp;»</span>](https://www.pacte-grenoble.fr/fr/actualites/mesurer-diversite-genre-contenus-mediatiques-lapport-sciences-sociales-computationnelles), Grenoble.'
+  fr: 'Journée d’étude [«&nbsp;Mesurer la diversité de genre dans les contenus médiatiques&nbsp;: l’apport des sciences sociales computationnelles&nbsp;»](https://www.pacte-grenoble.fr/fr/actualites/mesurer-diversite-genre-contenus-mediatiques-lapport-sciences-sociales-computationnelles), Grenoble.'
 - date: 2026-09-09
   title: "The Laudisi Observatory: A computational pipeline for framing and agenda dynamics in French continuous news"
   title_lang: en
