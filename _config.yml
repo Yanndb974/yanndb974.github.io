@@ -1,12 +1,14 @@
 title: Yann de Boisvilliers
 author: Yann de Boisvilliers
+# Site d'utilisateur GitHub Pages : le dépôt s'appelle yanndb974.github.io,
+# donc le site est servi à la racine du domaine, sans chemin de projet.
 url: "https://yanndb974.github.io"
-baseurl: "/site-yann-de-boisvilliers"
+baseurl: ""
 
 # Une description par langue ; une page peut la remplacer par la sienne.
 description:
-  en: "Master's student in sociology and computational social science at Institut Polytechnique de Paris. Research on French continuous news channels (the Laudisi Observatory)."
-  fr: "Étudiant en master de sociologie et sciences sociales computationnelles à l'Institut Polytechnique de Paris. Recherches sur les chaînes d'information en continu (Observatoire Laudisi)."
+  en: "Master's student in sociology and computational social science at Institut Polytechnique de Paris. Sociology of media and journalism: French 24-hour news channels, the Laudisi Observatory."
+  fr: "Étudiant en master de sociologie et sciences sociales computationnelles à l'Institut Polytechnique de Paris. Sociologie des médias et du journalisme : chaînes d'information en continu, Observatoire Laudisi."
 
 email: yann.deboisvilliers@psl.eu
 linkedin_username: yann-de-boisvilliers-875ab8275

@@ -1,0 +1,6 @@
+{%- comment -%}
+Nom d'une personne de _data/people.yml, avec un lien vers sa page si elle en a
+une. Paramètre : id. Aucun espace n'est ajouté avant ni après le nom.
+{%- endcomment -%}
+{%- assign p = site.data.people[include.id] -%}
+{%- if p.url -%}<a href="{{ p.url }}">{{ p.name }}</a>{%- else -%}{{ p.name }}{%- endif -%}

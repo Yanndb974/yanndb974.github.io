@@ -32,7 +32,8 @@ d'accès) ne s'appliquent donc pas.
 - **`X-Content-Type-Options` et `Permissions-Policy`** : même limite.
 - **Adresse électronique en clair** : choix assumé (elle figure déjà sur le
   CV), au prix d'un peu de spam.
-- **Pages de redirection** (`/resume/`) : générées par `jekyll-redirect-from`,
+- **Pages de redirection** (`/resume/` et les anciennes adresses
+  `/site-yann-de-boisvilliers/…`) : générées par `jekyll-redirect-from`,
   elles contiennent un petit script de redirection, hors du gabarit et donc
   hors CSP. Elles ne contiennent aucune donnée.
 

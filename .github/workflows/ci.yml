@@ -24,7 +24,6 @@ jobs:
       - name: Liens internes
         run: >
           bundle exec htmlproofer _site --disable-external
-          --swap-urls "^/site-yann-de-boisvilliers:"
           --ignore-files "/redirects.json/"
 
   secrets:

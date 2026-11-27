@@ -2,6 +2,7 @@
 ref: cv
 title: CV
 permalink: /fr/cv/
+redirect_from: /site-yann-de-boisvilliers/fr/cv/
 description: "Formation, expérience de recherche, prix, financements et compétences."
 ---
 <p class="download"><a href="{{ site.cv.fr | relative_url }}" type="application/pdf">Télécharger le CV complet (PDF, 2 pages)</a> · <a href="{{ site.cv.en | relative_url }}" type="application/pdf" hreflang="en" lang="en">English version</a></p>
@@ -9,8 +10,8 @@ description: "Formation, expérience de recherche, prix, financements et compét
 <section aria-labelledby="formation">
   <h2 id="formation">Formation</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">2026–27</span><div class="body"><p>Master 2 Sociologie quantitative et sciences sociales computationnelles, Institut Polytechnique de Paris. Mémoire sous la direction de Marshall A. Taylor.</p></div></li>
-    <li class="row"><span class="rail">2025–26</span><div class="body"><p>Master 1 Économie et sociétés, <span class="nowrap">Université Paris-Dauphine – PSL</span>, <span class="nowrap">Mines Paris – PSL</span> et EHESS. Mémoire sur l’Observatoire Laudisi, sous la direction de Samuel Bouron et Antoine Mazières.</p></div></li>
+    <li class="row"><span class="rail">2026–27</span><div class="body"><p>Master 2 Sociologie quantitative et sciences sociales computationnelles, Institut Polytechnique de Paris. Mémoire sous la direction de {% include person.html id="taylor" %}.</p></div></li>
+    <li class="row"><span class="rail">2025–26</span><div class="body"><p>Master 1 Économie et sociétés, <span class="nowrap">Université Paris-Dauphine – PSL</span>, <span class="nowrap">Mines Paris – PSL</span> et EHESS. Mémoire sur l’Observatoire Laudisi, sous la direction de {% include person.html id="bouron" %} et {% include person.html id="mazieres" %}.</p></div></li>
     <li class="row"><span class="rail">2022–25</span><div class="body"><p>Licence Sciences pour un monde durable, Université PSL.</p></div></li>
   </ol>
 </section>
@@ -18,10 +19,10 @@ description: "Formation, expérience de recherche, prix, financements et compét
 <section aria-labelledby="experience">
   <h2 id="experience">Expérience de recherche</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">2026</span><div class="body"><p>Stage de recherche, Institut des sciences sociales du politique, ENS Paris-Saclay (février–juillet). Encadrement&nbsp;: Baptiste Coulmont et Benoît de Courson.</p></div></li>
+    <li class="row"><span class="rail">2026</span><div class="body"><p>Stage de recherche en analyse computationnelle du paysage médiatique, Institut des sciences sociales du politique, ENS Paris-Saclay (février–juillet). Encadrement&nbsp;: {% include person.html id="coulmont" %} et {% include person.html id="courson" %}.</p></div></li>
     <li class="row"><span class="rail">2026</span><div class="body"><p>Séjour de recherche, London School of Economics (juin).</p></div></li>
-    <li class="row"><span class="rail">2025</span><div class="body"><p>Assistant de recherche, LISIS, Université Gustave Eiffel (mars–juin). Encadrement&nbsp;: Baptiste Kotras et Sylvain Brunier.</p></div></li>
-    <li class="row"><span class="rail">2024</span><div class="body"><p>Assistant de recherche, LEDa, <span class="nowrap">Université Paris-Dauphine – PSL</span> (trois mois, un jour par semaine). Encadrement&nbsp;: Ninon Moreau-Kastler.</p></div></li>
+    <li class="row"><span class="rail">2025</span><div class="body"><p>Assistant de recherche, LISIS, Université Gustave Eiffel (mars–juin). Encadrement&nbsp;: {% include person.html id="kotras" %} et {% include person.html id="brunier" %}.</p></div></li>
+    <li class="row"><span class="rail">2024</span><div class="body"><p>Assistant de recherche, LEDa, <span class="nowrap">Université Paris-Dauphine – PSL</span> (trois mois, un jour par semaine). Encadrement&nbsp;: {% include person.html id="moreau_kastler" %}.</p></div></li>
   </ol>
 </section>
 
@@ -36,8 +37,8 @@ description: "Formation, expérience de recherche, prix, financements et compét
 <section aria-labelledby="competences">
   <h2 id="competences">Compétences</h2>
   <dl class="rows">
-    <div class="row"><dt class="rail">Méthodes</dt><dd class="body">Capture de flux, reconnaissance de la parole, diarisation, OCR&nbsp;; segmentation thématique, regroupement non supervisé&nbsp;; analyse textuelle&nbsp;; ethnographie numérique</dd></div>
-    <div class="row"><dt class="rail">Programmation</dt><dd class="body">Python, R, LaTeX&nbsp;; web scraping</dd></div>
+    <div class="row"><dt class="rail">Méthodes</dt><dd class="body">Analyse de contenu assistée par ordinateur (reconnaissance de la parole, séparation des voix, lecture optique, suivi d’histoires, plongements de mots)&nbsp;; statistique (régression, statistique bayésienne, apprentissage statistique, tests de permutation)&nbsp;; codage manuel et accord inter-codeurs&nbsp;; ethnographie numérique</dd></div>
+    <div class="row"><dt class="rail">Programmation</dt><dd class="body">Python, R, LaTeX, Git&nbsp;; calcul sur grappe (SLURM)&nbsp;; collecte de données en ligne</dd></div>
     <div class="row"><dt class="rail">Logiciels</dt><dd class="body">QGIS, IRaMuTeQ, CorText, Gephi</dd></div>
     <div class="row"><dt class="rail">Langues</dt><dd class="body">Français (langue maternelle), anglais (courant)</dd></div>
   </dl>

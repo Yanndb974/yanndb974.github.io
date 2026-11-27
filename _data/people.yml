@@ -1,0 +1,26 @@
+# Personnes citées sur le site (encadrants). `url` : page personnelle ou
+# académique, seulement si elle vient de Yann (liste du 27/11/2026).
+# Sans `url`, le nom s'affiche sans lien. Affichage :
+#   {% include person.html id="coulmont" %}
+taylor:
+  name: Marshall A. Taylor
+bouron:
+  name: Samuel Bouron
+  url: https://dauphine.academia.edu/SamuelBouron
+mazieres:
+  name: Antoine Mazières
+  url: https://antonomase.fr/
+coulmont:
+  name: Baptiste Coulmont
+  url: https://coulmont.com/
+courson:
+  name: Benoît de Courson
+  url: https://regicid.github.io/
+kotras:
+  name: Baptiste Kotras
+  url: https://baptistekotras.wordpress.com/
+brunier:
+  name: Sylvain Brunier
+moreau_kastler:
+  name: Ninon Moreau-Kastler
+  url: https://ninonmoreaukastler.com/

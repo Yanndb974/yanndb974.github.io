@@ -21,14 +21,18 @@ site est construit ainsi).
    (déploiement classique).
 5. **Pas de secret, pas de donnée privée** dans le dépôt.
 6. **Ne pas pousser sur `main` ni modifier les réglages GitHub** sans accord.
+7. **Ne pas renommer le dépôt.** Son nom, `yanndb974.github.io`, fait servir
+   le site à la racine du domaine (voir `docs/architecture.md`).
+8. **Personnes citées** : nom et lien éventuel dans `_data/people.yml`,
+   affichés par `{% include person.html id="…" %}`. Un lien n'est ajouté que
+   s'il vient du propriétaire.
 
 ## Vérifier avant de rendre la main
 
 ```bash
 export PATH="/opt/homebrew/opt/ruby@3.3/bin:$PATH" LANG=en_US.UTF-8
 JEKYLL_ENV=production bundle exec jekyll build
-bundle exec htmlproofer _site --disable-external \
-  --swap-urls "^/site-yann-de-boisvilliers:" --ignore-files "/redirects.json/"
+bundle exec htmlproofer _site --disable-external --ignore-files "/redirects.json/"
 ```
 
 Puis contrôler visuellement à 375 px et à 1280 px, et vérifier qu'il n'y a

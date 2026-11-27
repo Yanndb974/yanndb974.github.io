@@ -22,6 +22,9 @@
 | Police auto-hébergée, sous-ensemble latin (≈ 67 Ko) | plus aucune requête tierce ; le latin couvre le français | Google Fonts |
 | CSP par `<meta>`, `script-src 'none'` | GitHub Pages n'envoie pas d'en-têtes personnalisés ; le site n'a besoin d'aucun script | — |
 | `/resume/` redirigé vers `/cv/` | les anciens liens continuent de fonctionner | supprimer l'ancienne URL |
+| Dépôt nommé `yanndb974.github.io` (27/11/2026) | GitHub Pages sert ce nom de dépôt à la racine du domaine : plus de `/site-yann-de-boisvilliers/` dans les adresses ; `robots.txt` et le sitemap deviennent lisibles par les moteurs | domaine personnel : payant, à renouveler, sans gain pour l'instant |
+| Anciennes adresses `/site-yann-de-boisvilliers/…` redirigées page par page (`redirect_from`) | les liens déjà partagés (courriels, diapositives, moteurs) mènent à la bonne page ; les autres tombent sur la 404 bilingue, qui renvoie vers l'accueil, la recherche et le CV | les laisser casser |
+| Encadrants cités avec un lien vers leur page (`_data/people.yml`) | le lecteur situe les encadrements ; une seule source pour chaque lien | liens écrits à la main dans chaque page |
 | Pas d'onglet Publications ni Carnet | aucune publication évaluée ni stratégie éditoriale à ce jour : un onglet vide nuit à la crédibilité | à ouvrir dès la première publication |
 | Laudisigram absent pour l'instant | n'est pas encore en ligne ; à présenter sur la page Recherche le jour de sa mise en ligne | — |
 
@@ -30,8 +33,8 @@
 | Choix | Hypothèse | Mécanisme | Comment l'évaluer |
 |---|---|---|---|
 | Titre de page visible, petit, au-dessus de la phrase d'ouverture | on sait plus vite où l'on est sans perdre la phrase clé | repérage immédiat, plutôt que de déduire la page de l'onglet actif | test de 5 secondes : « sur quelle page êtes-vous ? » |
-| Fiche « Laudisi » en lignes (chaînes, corpus, méthodes, code) | un évaluateur juge plus vite le sérieux du projet avec des faits vérifiables qu'avec un paragraphe | lecture en diagonale, crédibilité fondée sur des faits vérifiables | temps pour retrouver la taille du corpus |
-| Trois liens sous l'introduction (Recherche, CV, courriel) | les deux visites typiques, comité de sélection et chercheur, trouvent leur suite sans chercher | réduction du coût de décision, actions proportionnées | clics sur ces liens par rapport au menu (si des statistiques sont un jour ajoutées, sans cookie) |
+| Fiche « Laudisi » en lignes (chaînes, traitements, depuis, code) | un évaluateur juge plus vite le sérieux du projet avec des faits vérifiables qu'avec un paragraphe | lecture en diagonale, crédibilité fondée sur des faits vérifiables | temps pour retrouver la taille du corpus |
+| ~~Trois liens sous l'introduction (Recherche, CV, courriel)~~ retirés le 27/11/2026 | ils répétaient le menu et le pied de page ; l'accueil gagne en sobriété | moins d'éléments à lire avant les actualités | — |
 | Pas de menu « hamburger » sur mobile | quatre entrées tiennent sur une ligne ; les cacher coûte un geste de plus | reconnaissance plutôt que rappel | vérifié à 375 px |
 | CV : téléchargement en tête de page | le comité veut souvent le PDF, pas la page | action principale visible tout de suite | — |
 
@@ -51,10 +54,22 @@ n'est en place (choix de confidentialité).
 | Lighthouse / Core Web Vitals | ≥ 95 | ⏳ non mesuré, à faire sur la version en ligne |
 | Lecteur d'écran (VoiceOver) | parcours complet | ⏳ contrôle manuel à faire |
 
+## Refonte du 27 novembre 2026
+
+- Adresse : le dépôt passe de `site-yann-de-boisvilliers` à
+  `yanndb974.github.io` ; `baseurl` vide ; anciennes adresses redirigées.
+- Contenu aligné sur le CV du 24/11 : l'Observatoire couvre quatre chaînes
+  nationales et dix-sept antennes régionales, avec des séries comparables
+  entre chaînes depuis octobre 2026 ; le mémoire de M2 porte sur la
+  ressemblance entre médias d'information. Le « premier corpus » de mars 2026
+  n'est plus cité.
+- La page Recherche présente d'abord les questions (mémoires), puis
+  l'instrument ; les traitements techniques tiennent en une ligne.
+- Compétences reprises du CV (analyse de contenu assistée par ordinateur,
+  statistique, codage manuel).
+
 ## Limites connues
 
-- `robots.txt` n'est lu par les moteurs qu'à la racine du domaine : sur une
-  page de projet GitHub (`/site-yann-de-boisvilliers/`), il est sans effet.
-  Le sitemap peut être déclaré dans Google Search Console. Un domaine
-  personnel lèverait la limite.
+- La limite de l'ancienne page de projet (`robots.txt` ignoré hors de la
+  racine du domaine) est levée depuis le changement de nom du dépôt.
 - En-têtes HTTP non configurables (voir `SECURITY.md`).

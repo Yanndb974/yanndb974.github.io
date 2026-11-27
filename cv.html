@@ -2,7 +2,10 @@
 ref: cv
 title: CV
 permalink: /cv/
-redirect_from: /resume/
+redirect_from:
+  - /resume/
+  - /site-yann-de-boisvilliers/cv/
+  - /site-yann-de-boisvilliers/resume/
 description: "Education, research experience, awards, funding and skills."
 ---
 <p class="download"><a href="{{ site.cv.en | relative_url }}" type="application/pdf">Download the full CV (PDF, 2 pages)</a> · <a href="{{ site.cv.fr | relative_url }}" type="application/pdf" hreflang="fr" lang="fr">version française</a></p>
@@ -10,8 +13,8 @@ description: "Education, research experience, awards, funding and skills."
 <section aria-labelledby="education">
   <h2 id="education">Education</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">2026–27</span><div class="body"><p>Master’s (M2), Quantitative Sociology and Computational Social Sciences, Institut Polytechnique de Paris. Thesis supervised by Marshall A. Taylor.</p></div></li>
-    <li class="row"><span class="rail">2025–26</span><div class="body"><p>Master’s (M1), <span lang="fr">Économie et sociétés</span>, <span class="nowrap">Université Paris-Dauphine – PSL</span>, <span class="nowrap">Mines Paris – PSL</span> and EHESS. Thesis on the Laudisi Observatory, supervised by Samuel Bouron and Antoine Mazières.</p></div></li>
+    <li class="row"><span class="rail">2026–27</span><div class="body"><p>Master’s (M2), Quantitative Sociology and Computational Social Sciences, Institut Polytechnique de Paris. Thesis supervised by {% include person.html id="taylor" %}.</p></div></li>
+    <li class="row"><span class="rail">2025–26</span><div class="body"><p>Master’s (M1), <span lang="fr">Économie et sociétés</span>, <span class="nowrap">Université Paris-Dauphine – PSL</span>, <span class="nowrap">Mines Paris – PSL</span> and EHESS. Thesis on the Laudisi Observatory, supervised by {% include person.html id="bouron" %} and {% include person.html id="mazieres" %}.</p></div></li>
     <li class="row"><span class="rail">2022–25</span><div class="body"><p>Licence (bachelor’s), <span lang="fr">Sciences pour un monde durable</span>, Université PSL.</p></div></li>
   </ol>
 </section>
@@ -19,10 +22,10 @@ description: "Education, research experience, awards, funding and skills."
 <section aria-labelledby="experience">
   <h2 id="experience">Research experience</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">2026</span><div class="body"><p>Research intern, Institut des sciences sociales du politique, ENS Paris-Saclay (February–July). Supervised by Baptiste Coulmont and Benoît de Courson.</p></div></li>
+    <li class="row"><span class="rail">2026</span><div class="body"><p>Research intern in the computational analysis of the media landscape, Institut des sciences sociales du politique, ENS Paris-Saclay (February–July). Supervised by {% include person.html id="coulmont" %} and {% include person.html id="courson" %}.</p></div></li>
     <li class="row"><span class="rail">2026</span><div class="body"><p>Research stay, London School of Economics (June).</p></div></li>
-    <li class="row"><span class="rail">2025</span><div class="body"><p>Research assistant, LISIS, Université Gustave Eiffel (March–June). Supervised by Baptiste Kotras and Sylvain Brunier.</p></div></li>
-    <li class="row"><span class="rail">2024</span><div class="body"><p>Research assistant, LEDa, <span class="nowrap">Université Paris-Dauphine – PSL</span> (three months, part-time). Supervised by Ninon Moreau-Kastler.</p></div></li>
+    <li class="row"><span class="rail">2025</span><div class="body"><p>Research assistant, LISIS, Université Gustave Eiffel (March–June). Supervised by {% include person.html id="kotras" %} and {% include person.html id="brunier" %}.</p></div></li>
+    <li class="row"><span class="rail">2024</span><div class="body"><p>Research assistant, LEDa, <span class="nowrap">Université Paris-Dauphine – PSL</span> (three months, part-time). Supervised by {% include person.html id="moreau_kastler" %}.</p></div></li>
   </ol>
 </section>
 
@@ -37,8 +40,8 @@ description: "Education, research experience, awards, funding and skills."
 <section aria-labelledby="skills">
   <h2 id="skills">Skills</h2>
   <dl class="rows">
-    <div class="row"><dt class="rail">Methods</dt><dd class="body">Stream capture, speech recognition, speaker diarisation, OCR; topic segmentation, unsupervised clustering; text analysis; digital ethnography</dd></div>
-    <div class="row"><dt class="rail">Programming</dt><dd class="body">Python, R, LaTeX; web scraping</dd></div>
+    <div class="row"><dt class="rail">Methods</dt><dd class="body">Computer-assisted content analysis (speech recognition, speaker diarisation, OCR, story tracking, word embeddings); statistics (regression, Bayesian statistics, statistical learning, permutation tests); manual coding and inter-coder agreement; digital ethnography</dd></div>
+    <div class="row"><dt class="rail">Programming</dt><dd class="body">Python, R, LaTeX, Git; cluster computing (SLURM); web scraping</dd></div>
     <div class="row"><dt class="rail">Software</dt><dd class="body">QGIS, IRaMuTeQ, CorText, Gephi</dd></div>
     <div class="row"><dt class="rail">Languages</dt><dd class="body">French (native), English (fluent)</dd></div>
   </dl>

@@ -2,35 +2,35 @@
 ref: research
 title: Research
 permalink: /research/
-description: "The Laudisi Observatory, a pipeline that records and analyses French continuous news channels; theses, earlier projects and talks."
+redirect_from: /site-yann-de-boisvilliers/research/
+description: "Sociology of media and journalism: why news channels look alike, who gets to speak on air, and the Laudisi Observatory; theses, earlier projects and talks."
 ---
 <p class="lede">How do continuous news channels decide what counts as news, and who gets to speak about it?</p>
-<p>I work on the sociology of media and journalism with the methods of computational social science: large broadcast corpora, built and documented so that each measurement can be traced and reproduced.</p>
-
-<section aria-labelledby="laudisi">
-  <h2 id="laudisi">The Laudisi Observatory</h2>
-  <p>A pipeline I designed and maintain to record, transcribe and analyse French continuous news channels: stream capture, automatic speech recognition, speaker diarisation and OCR of on-screen banners.</p>
-  <dl class="facts">
-    <div><dt>Channels</dt><dd>BFMTV, CNews, franceinfo and LCI: on-screen banners on all four, speech on the first three</dd></div>
-    <div><dt>First corpus</dt><dd>March 2026, about 2,230 hours of broadcast</dd></div>
-    <div><dt>Methods</dt><dd>Topic segmentation, unsupervised clustering, sentence embeddings</dd></div>
-    <div><dt>Code</dt><dd><a href="https://github.com/{{ site.github_username }}/laudisi_observatory">Project description on GitHub</a></dd></div>
-  </dl>
-  <p>The project examines agenda and framing dynamics across channels: how far they converge in the topics they cover and the words they use, which channel takes up a topic first, and who gets to speak on air, including the gap between how often women are seen and how often they are heard.</p>
-</section>
+<p>I work on the sociology of media and journalism: 24-hour television news, media pluralism and broadcast regulation. I use the methods of computational social science, mainly the automated analysis of speech and text.</p>
 
 <section aria-labelledby="theses">
   <h2 id="theses">Theses</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">In progress</span><div class="body"><p>Master’s (M2) thesis on the mediated construction of socially relevant reality on continuous news channels: professional routines, framing structures and news formats. Supervised by Marshall A. Taylor (ENSAE-CREST).</p></div></li>
-    <li class="row"><span class="rail">Mar 2026</span><div class="body"><p><cite lang="fr">L’Observatoire Laudisi&nbsp;: sociologie computationnelle de l’information en continu française</cite>. Master’s (M1) thesis, supervised by Samuel Bouron and Antoine Mazières (IRISSO). Prix de la Recherche Impact Tank × L’Ascenseur.</p></div></li>
+    <li class="row"><span class="rail">In progress</span><div class="body"><p>Master’s (M2) thesis: a theory of resemblance between news media, built on one month of airtime on BFMTV, CNews, franceinfo and LCI (October 2026) and tested on the end of the year. Supervised by {% include person.html id="taylor" %} (ENSAE-CREST).</p></div></li>
+    <li class="row"><span class="rail">Mar 2026</span><div class="body"><p><cite lang="fr">L’Observatoire Laudisi&nbsp;: sociologie computationnelle de l’information en continu française</cite>. Master’s (M1) thesis, supervised by {% include person.html id="bouron" %} and {% include person.html id="mazieres" %} (IRISSO). Prix de la Recherche Impact Tank × L’Ascenseur.</p></div></li>
   </ol>
+</section>
+
+<section aria-labelledby="laudisi">
+  <h2 id="laudisi">The Laudisi Observatory</h2>
+  <p>To study these questions, I designed an infrastructure that records news channels around the clock. It follows agenda and framing from one channel to another: how far channels converge in topics and words, which one takes up a topic first, and who gets to speak on air, including the gap between how often women are seen and how often they are heard.</p>
+  <dl class="facts">
+    <div><dt>Channels</dt><dd>BFMTV, CNews, franceinfo and LCI; seventeen regional stations</dd></div>
+    <div><dt>Processing</dt><dd>Speech transcription, speaker tracking, reading of on-screen tickers, detection of advertising and repeats</dd></div>
+    <div><dt>Since</dt><dd>2025; series comparable across channels since October 2026</dd></div>
+    <div><dt>Code</dt><dd><a href="https://github.com/{{ site.github_username }}/laudisi_observatory">Project description on GitHub</a></dd></div>
+  </dl>
 </section>
 
 <section aria-labelledby="earlier">
   <h2 id="earlier">Earlier projects</h2>
   <ol class="rows">
-    <li class="row"><span class="rail">2025</span><div class="body"><p>Farming channels on YouTube: digital ethnography of farmer vloggers, brands and aesthetic creators, and text analysis of about two million comments. LISIS, with Baptiste Kotras and Sylvain Brunier.</p></div></li>
+    <li class="row"><span class="rail">2025</span><div class="body"><p>Farming channels on YouTube: digital ethnography of farmer vloggers, brands and aesthetic creators, and text analysis of about two million comments. LISIS, with {% include person.html id="kotras" %} and {% include person.html id="brunier" %}.</p></div></li>
     <li class="row"><span class="rail">2022–25</span><div class="body"><p>Bachelor’s research projects: the colonial dimension of knowledge relations in the chlordecone scandal in Martinique and Guadeloupe; the role of soil in urban development at Porte de Montreuil, Paris.</p></div></li>
   </ol>
 </section>

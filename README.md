@@ -1,13 +1,23 @@
 # Yann de Boisvilliers — site personnel
 
 Site académique bilingue (anglais / français) : présentation, recherche
-(Observatoire Laudisi, mémoires, communications), CV et contact.
+(mémoires, Observatoire Laudisi, communications), CV et contact.
 
-En ligne : <https://yanndb974.github.io/site-yann-de-boisvilliers/>
+En ligne : <https://yanndb974.github.io/>
 
 Site statique Jekyll, publié par GitHub Pages. Ni base de données, ni
 formulaire, ni cookie, ni JavaScript : la surface d'attaque se limite à des
 fichiers servis en HTTPS.
+
+## Pourquoi ce nom de dépôt
+
+GitHub Pages sert un dépôt nommé `<compte>.github.io` à la racine du domaine
+(site d'utilisateur) et tout autre dépôt sous un chemin à son nom (site de
+projet). Le dépôt s'appelle donc `yanndb974.github.io` (en minuscules, comme
+l'exige GitHub) et `baseurl` est vide. Jusqu'au 27/11/2026, il s'appelait
+`site-yann-de-boisvilliers` et le site vivait sous
+`/site-yann-de-boisvilliers/` ; ces anciennes adresses redirigent vers les
+nouvelles (`redirect_from` dans chaque page).
 
 ## Organisation
 
@@ -17,9 +27,11 @@ _data/
   i18n.yml           libellés de l'interface (en / fr) et menu
   news.yml           actualités de l'accueil (en / fr)
   talks.yml          communications (titre dans sa langue d'origine)
+  people.yml         personnes citées (encadrants) et lien vers leur page
 _includes/
   timeline.html      liste datée (actualités, communications)
   date.html          date dans la langue de la page
+  person.html        nom d'une personne, avec son lien s'il existe
 _layouts/default.html  gabarit unique : en-têtes, sécurité, SEO, menu, pied de page
 _sass/               styles (variables, typographie, listes, mise en page)
 assets/fonts/        EB Garamond auto-hébergée (licence SIL OFL, voir OFL.txt)
@@ -49,6 +61,10 @@ Ajouter une actualité ou une communication : une entrée dans
 `_data/news.yml` ou `_data/talks.yml`, avec les deux langues. Une date
 future affiche le point rouge « à venir ».
 
+Citer une personne : l'ajouter à `_data/people.yml` (avec `url` si elle a
+une page), puis écrire `{% include person.html id="identifiant" %}` dans la
+page. Pour ajouter un lien plus tard, il suffit de compléter `url`.
+
 ## Installation
 
 Prérequis : Ruby 3.3, la version utilisée par GitHub Pages. Les versions plus
@@ -67,15 +83,14 @@ des feuilles de style.
 ## Développement
 
 ```bash
-bundle exec jekyll serve          # http://127.0.0.1:4000/site-yann-de-boisvilliers/
+bundle exec jekyll serve          # http://127.0.0.1:4000/
 ```
 
 ## Tests
 
 ```bash
 JEKYLL_ENV=production bundle exec jekyll build
-bundle exec htmlproofer _site --disable-external \
-  --swap-urls "^/site-yann-de-boisvilliers:" --ignore-files "/redirects.json/"
+bundle exec htmlproofer _site --disable-external --ignore-files "/redirects.json/"
 ```
 
 La CI (`.github/workflows/ci.yml`) lance le build, la vérification des liens
@@ -85,7 +100,7 @@ request.
 ## Déploiement
 
 GitHub Pages construit le site depuis la branche `main` (mode classique,
-configuré dans *Settings → Pages*). Un merge sur `main` met le site en ligne
+configuré dans *Settings → Pages*). Un push sur `main` met le site en ligne
 en une à deux minutes. Pour revenir en arrière : `git revert` du commit
 fautif, puis push.
 
