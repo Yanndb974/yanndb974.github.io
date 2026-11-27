@@ -1,9 +1,10 @@
 # Personnes citées sur le site (encadrants). `url` : page personnelle ou
-# académique, seulement si elle vient de Yann (liste du 27/11/2026).
+# académique, seulement si elle vient de Yann (liste du 27/11/2026, Taylor ajouté le même jour).
 # Sans `url`, le nom s'affiche sans lien. Affichage :
 #   {% include person.html id="coulmont" %}
 taylor:
   name: Marshall A. Taylor
+  url: https://marshallataylor.com/
 bouron:
   name: Samuel Bouron
   url: https://dauphine.academia.edu/SamuelBouron
