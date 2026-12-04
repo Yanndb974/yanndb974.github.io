@@ -40,19 +40,3 @@ dl.rows dt {
   font-style: normal;
 }
 
-/* Upcoming items: dates later than the last build get a small red dot, as on a recording light. */
-
-.upcoming .rail {
-  color: var(--ink);
-}
-
-.upcoming .rail::before {
-  content: "";
-  display: inline-block;
-  width: 0.42em;
-  height: 0.42em;
-  margin-right: 0.45em;
-  border-radius: 50%;
-  background: var(--signal);
-  vertical-align: 0.1em;
-}

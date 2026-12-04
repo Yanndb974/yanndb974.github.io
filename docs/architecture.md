@@ -68,6 +68,16 @@ n'est en place (choix de confidentialité).
 - Compétences reprises du CV (analyse de contenu assistée par ordinateur,
   statistique, codage manuel).
 
+## Relecture du CV, 4 décembre 2026
+
+- Plus de point rouge ni de mention « à venir » : le site n'est construit
+  qu'au push, la mention restait affichée après la date. Les dates exactes
+  suffisent ; les actualités sont formulées de façon neutre.
+- Recherche et accueil partent du débat (homogénéisation de la sélection,
+  divergence de la parole) ; les chaînes françaises sont le cas étudié.
+- « Master’s theses » / « Mémoires de master » ; épreuve du mémoire de M2
+  sur novembre 2026-janvier 2027 ; détail des statistiques retiré du CV.
+
 ## Limites connues
 
 - La limite de l'ancienne page de projet (`robots.txt` ignoré hors de la

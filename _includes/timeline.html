@@ -3,15 +3,12 @@ Liste datée (actualités, communications). Paramètres :
   items : liste de _data ; chaque entrée a `date`, `en`, `fr`, et éventuellement
           `title` + `title_lang` (titre affiché en italique, dans sa langue) ;
   day   : true pour afficher le jour.
-Une date postérieure au build reçoit la classe `upcoming` (point rouge).
+Pas de mention « à venir » : les dates suffisent (un site statique la laisserait périmée).
 {%- endcomment -%}
-{%- assign t = site.data.i18n[page.lang] -%}
-{%- assign now = site.time | date: "%s" | plus: 0 -%}
 <ol class="rows">
 {%- for item in include.items %}
-  {%- assign ts = item.date | date: "%s" | plus: 0 %}
-  <li class="row{% if ts > now %} upcoming{% endif %}">
-    <time class="rail" datetime="{{ item.date | date: '%Y-%m-%d' }}">{% if ts > now %}<span class="visually-hidden">{{ t.upcoming }}</span>{% endif %}{% include date.html date=item.date day=include.day %}</time>
+  <li class="row">
+    <time class="rail" datetime="{{ item.date | date: '%Y-%m-%d' }}">{% include date.html date=item.date day=include.day %}</time>
     <div class="body">
       {%- if item.title %}<p><cite{% if item.title_lang != page.lang %} lang="{{ item.title_lang }}"{% endif %}>{{ item.title }}</cite></p>{% endif -%}
       {{ item[page.lang] | markdownify }}

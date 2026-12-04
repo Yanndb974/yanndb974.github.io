@@ -58,8 +58,8 @@ Ajouter une page :
    de `_data/i18n.yml`.
 
 Ajouter une actualité ou une communication : une entrée dans
-`_data/news.yml` ou `_data/talks.yml`, avec les deux langues. Une date
-future affiche le point rouge « à venir ».
+`_data/news.yml` ou `_data/talks.yml`, avec les deux langues. Aucune mention
+« à venir » : la date suffit.
 
 Citer une personne : l'ajouter à `_data/people.yml` (avec `url` si elle a
 une page), puis écrire `{% include person.html id="identifiant" %}` dans la
